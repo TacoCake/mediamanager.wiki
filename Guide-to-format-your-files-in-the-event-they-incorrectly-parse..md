@@ -32,7 +32,7 @@ Since this program is still in development **any** of the supported formats can 
 
 ### Here are the _**Currently**_ supported formats:
 * {SHOW_NAME} {SEASON} {EPISODE} {EPISODE_NAME}
-> **Example**: Adventure Time 10 6 ring of fire.mkv
+> **Example**: _Adventure Time 10 6 ring of fire.mkv_
 
 > **Name**: Adventure Time
 
@@ -45,7 +45,7 @@ Since this program is still in development **any** of the supported formats can 
 > **NOTE: Mob Psycho 100 is one of the shows that _**CAN NOT**_ use this format since the '100' will be detected as the season.**
 ***
 * {SHOW_NAME}  S{SEASON}E{EPISODE} {EPISODE_NAME}
-> **Example**: Mob Psycho 100 S1E2 Doubts about Youth -The Telepathy Club Appears-.mkv 
+> **Example**: _Mob Psycho 100 S1E2 Doubts about Youth -The Telepathy Club Appears-.mkv_
 
 > **Name**: Mob Psycho 100
 
