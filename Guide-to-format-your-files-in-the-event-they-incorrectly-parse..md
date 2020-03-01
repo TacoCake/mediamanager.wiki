@@ -31,4 +31,8 @@ Please follow the rest of the guide **until the very last step to ensure the bes
 Since this program is still in development **any** of the supported formats can change or end up not being supported eventually.
 
 #Here are the _**Currently**_ supported formats:
-* {SHOW_NAME} {SEASON} {EPISODE} >Example: Adventure Time 5 2 -> _Adventure Time S5E2_
+* {SHOW_NAME} {SEASON} {EPISODE} {EPISODE_NAME}
+> Example: Adventure Time 10 6 ring of fire -> _Name: <Adventure Time> Season: <5> Episode: <5> Episode Name: <ring of fire>_
+
+* {SHOW_NAME} S{SEASON}E{EPISODE} {EPISODE_NAME}
+> Example: Adventure Time 5 2 -> _Adventure Time S5E2_
