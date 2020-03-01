@@ -27,3 +27,8 @@ Without setting these extra bits of information, the program can't possibly know
 Please follow the rest of the guide **until the very last step to ensure the best use of the program**
 
 ## Supported Formats
+
+Since this program is still in development **any** of the supported formats can change or end up not being supported eventually.
+
+#Here are the _**Currently**_ supported formats:
+* {SHOW_NAME} {SEASON} {EPISODE} >Example: Adventure Time 5 2 -> _Adventure Time S5E2_
