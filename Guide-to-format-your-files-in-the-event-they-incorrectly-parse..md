@@ -43,7 +43,7 @@ Since this program is still in development **any** of the supported formats can 
 > **Episode Name**: ring of fire
 
 > **NOTE: Mob Psycho 100 is one of the shows that _**CAN NOT**_ use this format since the '100' will be detected as the season.**
-
+***
 * {SHOW_NAME}  S{SEASON}E{EPISODE} {EPISODE_NAME}
 > **Example**: Mob Psycho 100 S1E2 Doubts about Youth -The Telepathy Club Appears-.mkv 
 
