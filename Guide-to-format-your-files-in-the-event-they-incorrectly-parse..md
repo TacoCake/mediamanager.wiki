@@ -33,8 +33,14 @@ Since this program is still in development **any** of the supported formats can 
 ### Here are the _**Currently**_ supported formats:
 * {SHOW_NAME} {SEASON} {EPISODE} {EPISODE_NAME}
 > **Example**: Adventure Time 10 6 ring of fire.mkv
-> **Name**: Adventure Time **Season**: 5 **Episode**: 5 **Episode Name**: ring of fire
+> **Name**: Adventure Time
+> **Season**: 10
+> **Episode**: 6
+> **Episode Name**: ring of fire
 
 * {SHOW_NAME}  S{SEASON}E{EPISODE} {EPISODE_NAME}
 > **Example**: Mob Psycho 100 S1E2 Doubts about Youth -The Telepathy Club Appears-.mkv 
-> **Name**: Mob Psycho 100 **Season**: 1 **Episode**: 2 **Episode Name**: Doubts about Youth -The Telepathy Club Appears-
+> **Name**: Mob Psycho 100
+> **Season**: 1
+> **Episode**: 2
+> **Episode Name**: Doubts about Youth -The Telepathy Club Appears-
