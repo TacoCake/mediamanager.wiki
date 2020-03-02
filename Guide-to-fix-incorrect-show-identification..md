@@ -15,6 +15,8 @@ In the frequent event that the program gets the wrong poster, tags & description
 
 To fix this, you can **manually set the IMDB link to use in the edit page by copy-pasting a link into the text box**. Once set, you can simply click the **'refresh metadata'** button and the program will overwrite the tags and description. **However, to update the poster** you need to go to the bottom of the **edit page** and click on the poster you wish to change, select **'URL link'** and paste your IMDB link.
 
+If your show isn't on IMDB, you can always manually set the tags & description for you show.
+
 ### _**Don't forget to click apply.**_
 ---
 
