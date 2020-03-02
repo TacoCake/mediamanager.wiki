@@ -20,4 +20,5 @@ Refer to this guide ⇒ [Supported File Name Formats](https://github.com/TacoCak
 &nbsp;
 
 > How do I change / add posters for my shows?
+
 Refer to this guide ⇒ [Guide to posters](https://github.com/TacoCake/mediamanager/wiki/Guide-to-posters)
