@@ -36,7 +36,7 @@ Without setting these extra bits of information, the program can't possibly know
 **To add or change these bits of information** just click on the show card (**the one with the correct name**) then click on the '**Edit**' button, and change the respective information using the text boxes.
 **Information changes will save once you change pages.**
 
-Please follow the rest of the guide **until the very last step to ensure the best use of the program**
+To **remove the duplicate shows** you can go to the bottom of the **edit page** for each duplicate and click **remove show**.
 
 ## Supported File Name Formats
 
