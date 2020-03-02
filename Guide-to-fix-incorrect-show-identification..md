@@ -8,8 +8,9 @@ When you have a downloaded show that isn't being correctly parsed or identified,
 1. **What to do when the program doesn't automatically get the right show**.
 ---
 
-## What to do when the program doesn't automatically get the right show
+## Fixing IMDB identification
 
+---
 
 ## Alias & Abridged names
 >if your mislabeled show has both of these, ignore this step
