@@ -12,3 +12,5 @@ Refer to this guide ⇒ [Alias & Abridged names](https://github.com/TacoCake/med
 > The program incorrectly identifies episodes **and / or** has weird seasons (I.E.: season 100)
 
 Refer to this guide ⇒ [Supported File Name Formats](https://github.com/TacoCake/mediamanager/wiki/Guide-to-fix-incorrect-show-identification.#supported-file-name-formats)
+
+> How do I change / add posters for my shows?
