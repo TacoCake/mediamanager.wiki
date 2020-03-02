@@ -7,6 +7,10 @@ Refer to this guide ⇒ [Fixing IMDB identification](https://github.com/TacoCake
 
 > The program created duplicates of my show(s)?
 
+&nbsp;
+
+&nbsp;
+
 Refer to this guide ⇒ [Alias & Abridged names](https://github.com/TacoCake/mediamanager/wiki/Guide-to-fix-incorrect-show-identification.#alias--abridged-names)
 
 > The program incorrectly identifies episodes **and / or** has weird seasons (I.E.: season 100)
