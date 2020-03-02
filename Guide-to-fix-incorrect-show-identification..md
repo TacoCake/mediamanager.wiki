@@ -6,9 +6,7 @@
 
 When you have a downloaded show that isn't being correctly parsed or identified, please refer to this guide.
 
-**[Table of Contents]**
-1. **What to do when the program doesn't automatically get the right show**.
----
+&nbsp;
 
 ## Fixing IMDB identification
 In the frequent event that the program gets the wrong poster, tags & description for a specific show, it means that the program got the wrong IMDB page.
@@ -18,7 +16,12 @@ To fix this, you can **manually set the IMDB link to use in the edit page by cop
 If your show isn't on IMDB, you can always manually set the tags & description for you show.
 
 ### _**Don't forget to click apply.**_
+
+&nbsp;
+
 ---
+
+&nbsp;
 
 ## Alias & Abridged names
 Most times when a show isn't being correctly identified it's because the show doesn't have an **abridged** name or an **alias**. The 'name' value is set automatically by the program, and by default the **abridged** and **alias** are the same as the **name**.
@@ -39,6 +42,12 @@ Without setting these extra bits of information, the program can't possibly know
 **Information changes will save once you change pages.**
 
 To **remove the duplicate shows** you can go to the bottom of the **edit page** for each duplicate and click **remove show**.
+
+&nbsp;
+
+---
+
+&nbsp;
 
 ## Supported File Name Formats
 
