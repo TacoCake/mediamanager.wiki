@@ -3,10 +3,15 @@
 ---
 
 When you have a downloaded show that isn't being correctly parsed or identified, please refer to this guide.
-** [Table of Contents]**
+
+
+
+**[Table of Contents]**
 1. **What to do when the program doesn't automatically get the right show**.
 
 
+
+***
 
 ## What to do when the program doesn't automatically get the right show
 
