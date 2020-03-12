@@ -1,7 +1,7 @@
 Welcome to the media manager wiki!
 
 F.A.Q.:
-> The program didn't get the right show poster / description, what do I do?
+> The program didn't get the right show poster, description, or tags what do I do?
 
 Refer to this guide ⇒ [Fixing IMDB identification](https://github.com/TacoCake/mediamanager/wiki/Guide-to-fix-incorrect-show-identification.#fixing-imdb-identification)
 
