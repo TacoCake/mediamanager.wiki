@@ -74,3 +74,15 @@ Since this program is still in development **any** of the supported formats can 
 > **Episode**: 2
 
 > **Episode Name**: Doubts about Youth -The Telepathy Club Appears-
+
+***
+* {SHOW_NAME} {EPISODE} {EPISODE_NAME}
+> **Example**: _Bofuri 2.mkv_
+
+> **Name**: Bofuri
+
+> **Season**: 1 (with this format the season will always be 1)
+
+> **Episode**: 2
+
+> **Episode Name**: 
