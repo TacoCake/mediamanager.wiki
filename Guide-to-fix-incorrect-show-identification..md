@@ -77,12 +77,12 @@ Since this program is still in development **any** of the supported formats can 
 
 ***
 * {SHOW_NAME} {EPISODE} {EPISODE_NAME}
-> **Example**: _Bofuri 2.mkv_
+> **Example**: _Community 2 Spanish 101.mkv_
 
-> **Name**: Bofuri
+> **Name**: Community
 
 > **Season**: 1 (with this format the season will always be 1)
 
 > **Episode**: 2
 
-> **Episode Name**: 
+> **Episode Name**: Spanish 101
